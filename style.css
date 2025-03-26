@@ -1,0 +1,54 @@
+ .form-container{
+    margin: auto;
+    background-color: rgb(34, 191, 162);
+    padding: 3%;
+ }
+
+h1{
+    text-align: center;
+}
+
+.first{
+    display: flex;
+    gap: 14%;
+}
+
+.second{
+    display: flex;
+    gap: 16%;
+}
+
+.row-third{
+    display: flex;
+    gap: 19%;
+}
+
+.line-forth{
+    display: flex;
+    gap: 10%;
+}
+
+.highline-fifth{
+    display: flex;
+    gap: 9%;
+}
+
+.textline-six{
+    display: flex;
+    gap: 17%;
+}
+
+.center-seven{
+    display: flex;
+    gap: 28%;
+}
+
+.submit-button{
+    text-align: center;
+    display: block;
+    margin: auto;
+    background-color: green;
+    padding: 10px;
+    color: white;
+    font-size: 15px;
+}

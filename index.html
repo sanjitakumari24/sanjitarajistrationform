@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>html form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h1>Student Registration Form</h1>
+    <form class="form-container">
+        <div class="first">
+            <div>
+                <label> First Name:</label>
+                <input type="text" name="fname">
+            </div>
+            <div>
+                <label> Last Name:</label>
+                <input type="text" name="lname">
+            </div>
+           
+        </div><br>
+        <div class="second">
+        <div>
+            <label> Father's:</label>
+            <input type="text" name="father name">
+        </div>
+        <div>
+            <label > Mother's:</label>
+            <input type="text" name="mother name">
+        </div>
+    </div><br>
+
+    <div class="row-third">
+        <div class="input-group">
+            <label>Birth Date:</label>
+            <input type="date" name="date">
+        </div>
+        <div class="input-group">
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+        </div>
+    </div><br>
+        <div class="line-forth">
+            <div class="particular">
+                        <label>Parent's Signature:</label>
+                        <input type="text">
+                    </div>
+                    <div class="particular">       
+                        <label>Photo</label>
+                        <input type="file">
+                    </div>  
+        </div><br>
+
+        <div class="highline-fifth">
+                    <div class="bright">
+                        <label>Student's Signature:</label>
+                        <input type="text">
+                    </div>
+                    <div class="bright">
+                        <label>Address</label>
+                         <input type="textarea">
+                    </div>
+                </div><br>
+   
+            <div class="textline-six">
+            <div class="nature">
+                <label >City:</label>
+                <input type="text">
+            </div>
+            <div class="nature">
+                <label>State:</label>
+                <input type="text">
+            </div>
+        </div><br>
+
+            <div class="center-seven">
+            <div class="aria-clone">
+                <label>Hobbies:</label><br>
+
+                    <input type="checkbox" id="reading" name="hobbies" value="Reading">
+                    <label>Reading</label><br>
+            
+                    <input type="checkbox" id="sports" name="hobbies" value="Singing">
+                    <label>Singing</label><br>
+            
+                    <input type="checkbox" id="music" name="hobbies" value="Music">
+                    <label>Music</label><br>
+                </div>
+                <div class="aria-clone">
+                    <label>Course</label>
+                    <select name="Course">
+                        <option value="">---select---</option>
+                        <option> html </option>
+                        <option> css </option>
+                        <option> js  </option>
+                        <option> java </option>
+                        <option> c++ </option>
+                    </select>
+                </div>
+            </div>
+            <button class="submit-button" type="submit">Submit</button>
+        </form>
+   </form>
+</body>
+</html> 
